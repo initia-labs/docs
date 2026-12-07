@@ -4,6 +4,18 @@ description: Additions, updates, and fixes to InterwovenKit
 rss: true
 ---
 
+<Update label="December 3, 2026" description="v2.13.6" tags={["Bug Fix"]}>
+
+## Bug fixes
+
+- EVM bridge transfers and ERC-20 approvals no longer show "Transaction not
+  confirmed" when the wallet's RPC briefly fails to return the receipt.
+  InterwovenKit keeps checking for up to 30 seconds, so a transaction that was
+  already sent is confirmed and saved to your activity history instead of
+  looking failed. A transaction that reverts now shows "Transaction reverted".
+
+</Update>
+
 <Update label="November 10, 2026" description="v2.13.5" tags={["Bug Fix"]}>
 
 ## Bug fixes
